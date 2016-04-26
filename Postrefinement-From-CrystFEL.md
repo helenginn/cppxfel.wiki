@@ -51,4 +51,9 @@ test8 PART_CORR 0.20, RECALC_WAVE ON, OUT_REJECT OFF, sigma **38.28** sigma
 test9 same as test2, but IMAGE_LIMIT 3000 (minimum SAD-able number by CrystFEL), **32.73** sigma, 27.32 sigma after MERGE, **SOLVED**  
 test10 same as test2, but IMAGE_LIMIT 2000 (SAD impossible by CrystFEL), **24.34** sigma, 20.39 sigma after MERGE, **sites not found**
 
-Clearly, I should have put MAXIMUM_CYCLES 3 instead of 6.
+Clearly, I should have put MAXIMUM_CYCLES 3 instead of 6.　No, I checked ANODE peak heights at cycle-5. 
+
+test9 cycle-3 32.73 sigma, cycle-5 32.80 sigma  
+test10 cycle-3 24.34 sigma, cycle-5 24.33 sigma
+
+So, overfitting was not the problem! MERGE did something wrong. Maybe SIGMA is too high?
