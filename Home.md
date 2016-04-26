@@ -1,3 +1,3 @@
 Welcome to the cppxfel wiki!
 
-[[Post-refinement of intensities from CrystFEL|PRfromCrystFEL]]
+[[Postrefinement of intensities from CrystFEL|Postrefinement from CrystFEL]]
