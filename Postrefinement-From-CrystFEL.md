@@ -48,5 +48,7 @@ test5 PART_CORR 0.05, INIT_WAVE 1.246, OUT_REJECT OFF, 33.08 sigma
 test6 PART_CORR 0.05, RECALC_WAVE ON, OUT_REJECT OFF, BIN_PART ON, 34.37 sigma  
 test7 PART_CORR 0.20, RECALC_WAVE ON, OUT_REJECT OFF, BIN_PART ON, 34.01 sigma  
 test8 PART_CORR 0.20, RECALC_WAVE ON, OUT_REJECT OFF, sigma 38.28 sigma  
-test9 same as test2, but IMAGE_LIMIT 3000 (minimum SAD-able number by CrystFEL), 32.73 sigma, sites found, but SHELXE failed...  
-test10 same as test2, but IMAGE_LIMIT 2000 (SAD impossible by CrystFEL), 24.34 sigma, sites not found
+test9 same as test2, but IMAGE_LIMIT 3000 (minimum SAD-able number by CrystFEL), 32.73 sigma, 27.32 sigma after MERGE, 2 sites found, but SHELXE failed...  
+test10 same as test2, but IMAGE_LIMIT 2000 (SAD impossible by CrystFEL), 24.34 sigma, 20.39 sigma after MERGE, sites not found
+
+Clearly, I should have put MAXIMUM_CYCLES 3 instead of 6.
