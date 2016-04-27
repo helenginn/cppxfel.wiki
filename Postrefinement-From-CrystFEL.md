@@ -49,7 +49,9 @@ test6 PART_CORR 0.05, RECALC_WAVE ON, OUT_REJECT OFF, BIN_PART ON, **34.37** sig
 test7 PART_CORR 0.20, RECALC_WAVE ON, OUT_REJECT OFF, BIN_PART ON, **34.01** sigma  
 test8 PART_CORR 0.20, RECALC_WAVE ON, OUT_REJECT OFF, sigma **38.28** sigma  
 test9 same as test2, but IMAGE_LIMIT 3000 (minimum SAD-able number by CrystFEL), **32.73** sigma, 27.32 sigma after MERGE, **SOLVED**  
-test10 same as test2, but IMAGE_LIMIT 2000 (SAD impossible by CrystFEL), **24.34** sigma, 20.39 sigma after MERGE, **sites not found**
+test10 same as test2, but IMAGE_LIMIT 2000 (SAD impossible by CrystFEL), **24.34** sigma, 20.39 sigma after MERGE, **sites not found**  
+test11 same as test9, but with DEFAULT_TARGET_FUNCTION 11,  **32.09** sigma, 26.07 sigma after MERGE  
+test12 same as test10, but with DEFAULT_TARGET_FUNCTION 11,  **23.73** sigma, 19.28 sigma after MERGE  
 
 # Overfitting?
 
