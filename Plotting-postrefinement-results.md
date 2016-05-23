@@ -34,4 +34,12 @@ smoothScatter(params$Correl, params$Partcorrel, xlim=c(0, 1), ylim=c(0, 1))
 smoothScatter(params$Refcount, params$Partcorrel, ylim=c(0, 1))
 smoothScatter(params$Refcount, params$Correl, ylim=c(0, 1))
 smoothScatter(params$rlpSize, params$Partcorrel, ylim=c(0, 1))
+
+# partiality plot
+par(mfrow=c(4, 1))
+for (i in 0:3) {
+  df <- read.csv(paste0("partiality_",i,".csv"), header=TRUE)
+  plot(df$wavelength, df$percentage, type="l")
+  lines(df$wavelength, df$partiality * 100, col=2)
+}
 ```
